@@ -42,8 +42,8 @@ const start = async () => {
       console.log(`Server running on port ${port}`);
     });
   } catch (error) {
-    console.error(error.message);
-    process.exit(1);
+    console.log("Startup error:", error.message);
+    setTimeout(() => process.exit(1), 2000);
   }
 };
 
