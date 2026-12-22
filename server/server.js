@@ -1,3 +1,4 @@
+console.log("MONGO_URI set:", !!process.env.MONGO_URI); console.log("JWT_SECRET set:", !!process.env.JWT_SECRET);
 require('dotenv').config();
 const express = require('express');
 const cors = require('cors');
